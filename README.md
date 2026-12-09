@@ -2,10 +2,6 @@
 
 nudge is a Windows tool that moves every cheat sheet and reference note (Markdown, text, Word, PDF, screenshots) into one Git-tracked library and shows the sheets that match the project you are in: a line in the PowerShell prompt, an index and MCP tools for coding agents, and a hotkey popup with live search. It tracks which sheets you actually open and reminds you of relevant ones you have not used, with hybrid keyword and embedding search on a local Ollama that falls back to keyword search when Ollama is down, a secret scan on every import, and no background service.
 
-## Demo
-
-**2-minute walkthrough:** [Watch on Loom](TODO-LOOM-URL)
-
 ## Tech stack
 
 Versions are the ones declared in the manifests or resolved in `package-lock.json` and `apps/popup/src-tauri/Cargo.lock`.
