@@ -2,6 +2,20 @@
 
 nudge is a Windows tool that moves every cheat sheet and reference note (Markdown, text, Word, PDF, screenshots) into one Git-tracked library and shows the sheets that match the project you are in: a line in the PowerShell prompt, an index and MCP tools for coding agents, and a hotkey popup with live search. It tracks which sheets you actually open and reminds you of relevant ones you have not used, with hybrid keyword and embedding search on a local Ollama that falls back to keyword search when Ollama is down, a secret scan on every import, and no background service.
 
+## Demo
+
+[![nudge explainer: the prompt line in two projects, the hotkey popup searching and previewing a sheet, a blocked import and the agent context](docs/media/nudge-explainer-preview.webp)](docs/media/nudge-explainer.mp4)
+
+**42-second explainer:** [docs/media/nudge-explainer.mp4](docs/media/nudge-explainer.mp4) (1920x1080, no sound, with captions).
+
+Recorded from a demo profile at `C:\nudge-demo` holding the 15 sheets in `tools/eval/corpus/` and three small projects. The terminal scenes replay real output captured from the prompt hook and the CLI in that profile. The popup is the built frontend in `apps/popup/dist`, run in Chromium and talking to the real sidecar, with live search results from `bge-m3` on Ollama.
+
+| | |
+| --- | --- |
+| ![The prompt line naming the matching sheets in two projects](docs/img/prompt-hook.png) | ![The popup with live results for "keep data when container deleted"](docs/img/popup-results.png) |
+| ![A sheet section opened in the popup](docs/img/popup-preview.png) | ![nudge add refusing a file with an AWS key in it](docs/img/secret-scan.png) |
+| ![nudge context, the index a coding agent gets at session start](docs/img/agent-context.png) | |
+
 ## Tech stack
 
 Versions are the ones declared in the manifests or resolved in `package-lock.json` and `apps/popup/src-tauri/Cargo.lock`.
