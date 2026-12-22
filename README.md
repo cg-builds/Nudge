@@ -1,5 +1,7 @@
 # nudge
 
+**See it:** [cg-builds.com/tools/nudge](https://cg-builds.com/tools/nudge/)
+
 nudge is a Windows tool that moves every cheat sheet and reference note (Markdown, text, Word, PDF, screenshots) into one Git-tracked library and shows the sheets that match the project you are in: a line in the PowerShell prompt, an index and MCP tools for coding agents, and a hotkey popup with live search. It tracks which sheets you actually open and reminds you of relevant ones you have not used, with hybrid keyword and embedding search on a local Ollama that falls back to keyword search when Ollama is down, a secret scan on every import, and no background service.
 
 ## Demo
