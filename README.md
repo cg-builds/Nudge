@@ -106,7 +106,7 @@ flowchart LR
 | Metric | Result | Conditions | Source |
 | --- | --- | --- | --- |
 | Tests passing | 142 of 142 | `tools\check.cmd` started from Git Bash on Windows 11, Node 24.21.0, 2026-11-03; the test step reported 27.4 s | Output of `tools\check.cmd` (`node --test` summary) |
-
+| Tests in the suite | 166 | Counted in the code on 2026-12-25; 24 were added after the Nov 3 run above, and the full suite has not been rerun on Windows since | `test(` cases in the `*.test.ts` files |
 | Prompt hook, entering a project | 7.7 ms median, 10.5 ms p95 (budget 50 ms) | 50 runs in one PowerShell 7.6.9 session, 42 cached projects; the first prompt of a fresh session took 79 ms median over 10 sessions | `npm run bench`, `docs/results/bench-2026-11-03-2008.json` |
 | Keyword search | 16 ms median, 17.5 ms p95 (budget 100 ms) | 120 queries through the popup's sidecar, request to reply, 2,401 sections | same |
 | Hybrid search, Ollama warm | 191 ms median, 230 ms p95 (budget 1 s) | same queries, bge-m3 on Ollama 0.40.8, 2,401 embedded sections | same |
